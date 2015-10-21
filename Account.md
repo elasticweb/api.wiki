@@ -29,6 +29,3 @@
   }
 }
 ```
-
-### Error Response JSON
-

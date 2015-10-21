@@ -1,0 +1,2 @@
+- [Account](Account)
+  - [Get all accounts](Account#get-all-accounts)

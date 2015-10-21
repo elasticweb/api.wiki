@@ -2,7 +2,7 @@
 
 `GET /api/account/list`
 
-### Response
+### Response JSON
 
 ```json
 {
@@ -29,3 +29,6 @@
   }
 }
 ```
+
+### Error Response JSON
+

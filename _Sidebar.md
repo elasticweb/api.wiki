@@ -1,2 +1,3 @@
+- [Home](https://github.com/elasticweb/api/wiki)
 - [Account](Account)
   - [Get all accounts](Account#get-all-accounts)
